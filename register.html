@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Gym Registration</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background-color: plum;
+    margin:0;
+    padding:0;
+}
+
+/* Form container */
+.container{
+    width:400px;
+    margin:100px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+
+/* Heading */
+h2{
+    text-align:center;
+    color:#333;
+}
+
+/* Input fields */
+input, select{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    border-radius:5px;
+    border:1px solid #ccc;
+}
+
+/* Submit button */
+input[type="submit"]{
+    background:#28a745;
+    color:white;
+    border:none;
+    margin-top:15px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+input[type="submit"]:hover{
+    background:#218838;
+}
+
+label{
+    font-weight:bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Member Registration</h2>
+
+<form action="register.php" method="post">
+
+<label>Name</label>
+<input type="text" name="name" required>
+<br><br>
+
+<label>Email</label>
+<input type="email" name="email" required>
+<br><br>
+
+<label>Phone</label>
+<input type="text" name="phone" required>
+<br><br>
+
+<label>Membership Plan</label>
+<select name="plan">
+<option>Basic</option>
+<option>Standard</option>
+<option>Premium</option>
+</select>
+
+<br><br>
+
+<input type="submit" value="Register">
+
+</form>
+
+</div>
+
+</body>
+</html>
